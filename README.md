@@ -1,14 +1,14 @@
-# 🐸 Magic Spells
+# Magic Spells
 
 Um duelo mágico local para dois jogadores. Depois de descobrir que Epstheus o traiu com sua esposa, Godfrey o desafia para um confronto na arena. Controle um dos goblins, lance feitiços e vença o duelo.
 
-## ✨ Sobre o jogo
+## Sobre o jogo
 
 Godfrey e Epstheus são goblins com sprites e animações próprios. Cada rodada distribui uma sequência de poderes; use movimento e ataques para acertar o oponente, proteger-se ou controlar a arena.
 
 Obstáculos surgem no começo de cada rodada. São gerados de 2 a 4, em posições aleatórias, e desaparecem junto com o projétil que os atingir.
 
-## 🎮 Controles
+## Controles
 
 | Jogador | Mover | Atacar |
 | --- | --- | --- |
@@ -26,13 +26,13 @@ Segure o botão de ataque ao usar pedra para ajustar o ângulo do disparo.
 
 Projéteis de jogadores diferentes se anulam quando colidem. Acertar o adversário encerra a rodada e marca um ponto.
 
-## ▶️ Como jogar
+## Como jogar
 
 1. Abra o projeto no **Godot Engine 4**.
 2. Execute `scenes/ui/start_screen.tscn` (ou pressione **F6** nessa cena).
 3. Pressione `Espaço` ou `←` para começar.
 
-## 🧩 Estrutura do projeto
+## Estrutura do projeto
 
 ```text
 scenes/
@@ -44,7 +44,7 @@ scenes/
 assets/         # Sprites e imagens
 ```
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - Godot Engine 4
 - GDScript
